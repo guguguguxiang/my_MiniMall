@@ -1,0 +1,11 @@
+# 忽略 backend 下的 .env 文件
+backend/.env
+
+frontend/.env
+
+# 忽略 node_modules（在任何层级）
+node_modules/
+
+# 其他你希望忽略的...
+.DS_Store
+Thumbs.db
